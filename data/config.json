@@ -1,0 +1,17 @@
+{
+  "build": "4fdv-ebc51a",
+  "stack": [
+    "javascript",
+    "python",
+    "lua",
+    "typescript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 433,
+  "rev": "tad4-d2fa"
+}
+# jf9jbv
