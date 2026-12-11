@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+while IFS= read -r line; do
+  printf '%s\n' "$line"
+done < presets.txt
+# kmub-d07c
+# qd4t9y
